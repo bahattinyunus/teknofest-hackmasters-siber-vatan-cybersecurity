@@ -1,112 +1,128 @@
-<!-- TEKNOFEST-README-HEADER: v1 -->
-<a id="ust"></a>
+# 🛡️ Teknofest HackMasters: İleri Seviye Siber Güvenlik ve Ofansif Sızma Testi Platformu
 
-<div align="center">
+![HackMasters Banner](https://img.shields.io/badge/Status-Active%20Development-success?style=for-the-badge&logo=shield&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![Security](https://img.shields.io/badge/Security-Red%20Team%20Operations-red?style=for-the-badge&logo=kalilinux&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=open-source-initiative&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Cross--Platform-lightgrey?style=for-the-badge&logo=linux&logoColor=black)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./docs/assets/banner-light.svg" />
-  <img alt="Teknofest Hackmasters Siber Vatan Cybersecurity banner" src="./docs/assets/banner-dark.svg" width="100%" />
-</picture>
+## 🌟 Detaylı Proje Vizyonu ve Felsefesi
 
-<h1>Teknofest Hackmasters Siber Vatan Cybersecurity</h1>
+**Teknofest HackMasters**, sıradan bir siber güvenlik aracı deposu olmanın çok ötesindedir; Türkiye'nin dijital sınırlarını koruyacak, ulusal siber savunma doktrinine hakim ve teknik açıdan üstün yeteneklere sahip **"Siber Vatan"** muhafızlarını yetiştirmek amacıyla titizlikle tasarlanmış kapsamlı bir eğitim, simülasyon ve operasyon platformudur. Bu proje, siber uzayın bir savaş alanı haline geldiği günümüz dünyasında, yerli ve milli siber güvenlik kabiliyetlerimizi en üst seviyeye çıkarmayı hedeflerken, aynı zamanda katılımcılarına ofansif (Red Team) ve defansif (Blue Team) güvenlik metodolojilerini pratik uygulamalarla öğretmeyi amaçlayan bir akademi niteliği taşımaktadır. Depo içerisinde yer alan her bir kod satırı, her bir dokümantasyon parçası ve geliştirilen her bir modül, Türkiye'nin teknolojik bağımsızlık mücadelesine ve Milli Teknoloji Hamlesi vizyonuna doğrudan hizmet edecek şekilde kurgulanmıştır.
 
-<p><strong>TEKNOFEST 2026 için geliştirilen açık mühendislik projesi.</strong></p>
+Amacımız, sadece teknik araçlar (exploit scriptleri, tarayıcılar, analizörler) sağlamak veya popüler güvenlik açıklarını göstermek değildir; asıl gayemiz, etik hackerlık felsefesini içselleştirmiş, analitik düşünme yeteneği gelişmiş, kriz anlarında soğukkanlılıkla karar verebilen ve karmaşık siber tehditleri proaktif bir yaklaşımla bertaraf edebilen nitelikli insan kaynağını ekosisteme kazandırmaktır. HackMasters, katılımcılarını birer "script kiddie" olmaktan kurtarıp, ağ protokollerinin derinliklerine inebilen, işletim sistemi mimarisine hakim ve zafiyetlerin kök nedenlerini analiz edebilen gerçek birer siber güvenlik uzmanına dönüştürmeyi vaat etmektedir.
 
-<p>
-  <img src="https://img.shields.io/badge/TEKNOFEST-2026-E30A17?style=for-the-badge&logo=rocket&logoColor=white" alt="TEKNOFEST 2026" />
-  <img src="https://img.shields.io/badge/README-TECHNICAL-0B192C?style=for-the-badge" alt="Technical README" />
-  <a href="https://github.com/bahattinyunus/teknofest-hackmasters-siber-vatan-cybersecurity/commits/main"><img src="https://img.shields.io/github/last-commit/bahattinyunus/teknofest-hackmasters-siber-vatan-cybersecurity?style=for-the-badge&color=06B6D4&label=SON%20COMMIT" alt="Son commit" /></a>
-</p>
+## 🚀 Kapsamlı Teknik Özellikler ve Modüller
 
-<p>
-  <a href="#proje-ozeti"><strong>Özet</strong></a> •
-  <a href="#mimari-ve-teknik-kapsam"><strong>Mimari</strong></a> •
-  <a href="#dogrulama-ve-metrikler"><strong>Metrikler</strong></a> •
-  <a href="#kurulum-ve-calistirma"><strong>Kurulum</strong></a> •
-  <a href="#guvenli-kullanim"><strong>Güvenlik</strong></a>
-</p>
+Bu platform, modüler bir mimari üzerine inşa edilmiş olup, her biri belirli bir siber güvenlik disiplinine odaklanan özelleştirilmiş araçlar ve dökümanlar bütünüdür. Aşağıda projenin mevcut ve planlanan temel bileşenlerinin detaylı teknik açıklamaları yer almaktadır:
 
-</div>
+*   **🔍 Gelişmiş Akıllı Port ve Servis Tarayıcı (`src/scanner.py`):**
+    Bu modül, sadece açık portları listelemekle kalmaz, aynı zamanda hedef sistem üzerinde çalışan servislerin versiyonlarını (Banner Grabbing), işletim sistemi parmak izlerini (OS Fingerprinting) ve potansiyel yapılandırma hatalarını tespit etmek için gelişmiş TCP/IP soket programlama tekniklerini kullanır. Standart `nmap` taramalarına alternatif olarak geliştirilen bu araç, özellikle Python'un `socket` ve `scapy` kütüphanelerinin gücünü kullanarak, güvenlik duvarlarını (Firewall) ve saldırı tespit sistemlerini (IDS/IPS) atlatma (Evasion) tekniklerini simüle etmek amacıyla özelleştirilebilir paket manipülasyonu yetenekleriyle donatılacaktır.
+    
+*   **📚 Derinlemesine Metodoloji Dokümantasyonu (`docs/methodology.md`):**
+    Siber güvenlikte başarının anahtarı, disiplinli ve standartlara uygun bir çalışma metodolojisidir. Bu dokümantasyon seti, PTES (Penetration Testing Execution Standard) ve OWASP (Open Web Application Security Project) standartlarını temel alarak, bir sızma testinin tüm yaşam döngüsünü en ince ayrıntısına kadar ele alır. Keşif (Reconnaissance) aşamasındaki pasif bilgi toplama tekniklerinden (OSINT), aktif tarama stratejilerine; Zafiyet Analizi (Vulnerability Assessment) süreçlerinden, İstismar (Exploitation) ve Yetki Yükseltme (Privilege Escalation) adımlarına; son olarak da izleri temizleme ve profesyonel raporlama süreçlerine kadar her adım, gerçek dünya senaryoları ve vaka analizleriyle zenginleştirilerek sunulmaktadır.
+    
+*   **🛡️ Otomatize Zafiyet Analiz ve Sömürü Modülleri (Geliştirme Aşamasında):**
+    Projenin ilerleyen fazlarında, yaygın web uygulama zafiyetlerini (SQL Injection, Cross-Site Scripting - XSS, Cross-Site Request Forgery - CSRF, Remote Code Execution - RCE) ve ağ tabanlı güvenlik açıklarını (SMB Ghost, EternalBlue vb.) otomatik olarak tespit edip raporlayabilen, hatta kontrollü ortamlarda bu zafiyetleri doğrulama (Proof of Concept - PoC) yeteneğine sahip modüller entegre edilecektir. Bu modüller, Fuzzing teknikleri ve statik/dinamik kod analizi (SAST/DAST) yöntemlerini harmanlayarak yüksek doğruluk oranına sahip sonuçlar üretmeyi hedefler.
+    
+*   **📊 Profesyonel Raporlama ve Tehdit İstihbaratı Şablonları:**
+    Bir siber güvenlik uzmanının en önemli yetkinliklerinden biri, teknik bulguları hem teknik ekiplere hem de üst yönetime anlaşılır bir dille aktarabilmesidir. HackMasters platformu, CVSS (Common Vulnerability Scoring System) skorlama sistemine tam uyumlu, risk seviyelerini renk kodlarıyla görselleştiren, yönetici özetleri ve teknik detay ekleri içeren endüstri standardında rapor şablonları sunar.
 
----
+## 🛠️ Detaylı Kurulum ve Yapılandırma Rehberi
 
-<a id="proje-ozeti"></a>
-## Proje Özeti
+Projeyi yerel geliştirme ortamınızda (Local Environment) sorunsuz bir şekilde çalıştırmak ve geliştirmeye başlamak için aşağıdaki adımları sırasıyla ve dikkatlice uygulamanız gerekmektedir. Proje, platform bağımsız (Cross-Platform) olarak tasarlanmış olup Windows, Linux ve macOS işletim sistemlerinde çalışabilir:
 
-> [!IMPORTANT]
-> **Yarışma bağlamı:** TEKNOFEST 2026
-> **Depo:** [`bahattinyunus/teknofest-hackmasters-siber-vatan-cybersecurity`](https://github.com/bahattinyunus/teknofest-hackmasters-siber-vatan-cybersecurity)
-> **Kapsam:** Bu README, teknik hakemin ilk incelemesinde projenin amacı, çalıştırılabilirliği ve doğrulama durumunu hızlıca değerlendirebilmesi için standardize edilmiştir.
+1.  **Deponun Klonlanması:**
+    Öncelikle, kaynak kodları yerel diskinize indirmek için Git versiyon kontrol sistemini kullanmalısınız. Terminal veya Komut İstemi'nizi açın ve aşağıdaki komutu girin:
+    ```bash
+    git clone https://github.com/bahattinyunus/teknofest_hackmasters.git
+    ```
 
-﻿<!-- TEKNOFEST-REPOSITORY-NAME:START -->.
+2.  **Proje Dizinine Geçiş:**
+    İndirme işlemi tamamlandıktan sonra, proje kök dizinine geçiş yapın:
+    ```bash
+    cd teknofest_hackmasters
+    ```
 
-> **Kaynak içerik:** Aşağıdaki özgün dokümantasyon, proje ayrıntılarının asıl kaynağıdır. Bu üst bölüm yalnızca ortak TEKNOFEST sunum standardını sağlar; proje metrikleri ve iddiaları mevcut içerikteki kanıtlarla birlikte değerlendirilmelidir.
+3.  **Sanal Ortamın (Virtual Environment) Hazırlanması:**
+    Bağımlılıkların sistem genelindeki Python paketleriyle çakışmasını önlemek için izole bir sanal ortam oluşturulması şiddetle tavsiye edilir (Best Practice):
+    ```bash
+    python -m venv venv
+    ```
+    
+    Oluşturulan sanal ortamı aktif hale getirmek için işletim sisteminize uygun komutu kullanın:
+    *   **Windows için:**
+        ```powershell
+        .\venv\Scripts\activate
+        ```
+    *   **Linux ve macOS için:**
+        ```bash
+        source venv/bin/activate
+        ```
 
-<a id="mimari-ve-teknik-kapsam"></a>
-## Mimari ve Teknik Kapsam
+4.  **Bağımlılıkların Yüklenmesi:**
+    Projenin çalışması için gerekli olan üçüncü parti kütüphaneleri (ileride requirements.txt dosyasına eklenecektir) pip paket yöneticisi aracılığıyla yükleyin:
+    ```bash
+    # (Mevcut sürümde harici bağımlılık bulunmamaktadır, ileride eklenecektir)
+    # pip install -r requirements.txt
+    ```
 
-Bu depodaki modüller, çalışma akışları ve sistem sınırları için aşağıdaki özgün README bölümlerine bakın. Yeni teknik iddialar eklenmemiş; proje sahibinin mevcut dokümantasyonu korunmuştur.
+## 💻 Kapsamlı Kullanım Senaryoları ve Örnekler
 
-```mermaid
-flowchart LR
-    A[Veri / Sensör / Girdi] --> B[İşleme ve Karar Katmanı]
-    B --> C[Çıktı / Kontrol / Görselleştirme]
-    C --> D[Loglama ve Doğrulama]
-    D -. geri besleme .-> B
-    classDef input fill:#0B192C,stroke:#06B6D4,color:#F8FAFC
-    classDef core fill:#1E293B,stroke:#E30A17,color:#F8FAFC
-    classDef output fill:#0F172A,stroke:#10B981,color:#F8FAFC
-    class A input
-    class B core
-    class C,D output
+### Temel Port Tarama Operasyonu
+Geliştirdiğimiz `scanner.py` aracı, komut satırı argümanlarını (Command Line Arguments) dinamik olarak işleyerek esnek bir kullanım sunar. Aracı çalıştırmak için aşağıdaki yapıyı kullanabilirsiniz:
+
+```bash
+python src/scanner.py <hedef_ip_veya_domain> [opsiyonel_parametreler]
 ```
 
-<a id="dogrulama-ve-metrikler"></a>
-## Doğrulama ve Metrikler
+**Senaryo 1: Standart Tarama**
+Bir hedef sistemin en yaygın kullanılan portlarını (FTP, SSH, HTTP, HTTPS vb.) hızlıca taramak için:
+```bash
+python src/scanner.py 192.168.1.10 --ports 21 22 80 443 3389
+```
+Bu komut, belirtilen IP adresindeki kritik servis portlarının durumunu kontrol eder ve sonuçları ekrana basar.
 
-> [!NOTE]
-> Metrik değerleri, test koşulları veya saha sonuçları bu otomatik üst bölümde uydurulmamıştır. Projeye özgü ölçümler aşağıdaki özgün dokümantasyonda mevcutsa oradan alınmalıdır; yoksa gerçek test sonuçlarıyla güncellenmelidir.
+**Senaryo 2: Genişletilmiş Ağ Analizi (Gelecek Özellik)**
+(Geliştirme aşamasında) Belirli bir IP aralığını (CIDR notasyonu ile) taramak ve sonuçları bir JSON dosyasına kaydetmek için planlanan kullanım:
+```bash
+python src/scanner.py 192.168.1.0/24 --output results.json --thread 10
+```
 
-| Kontrol alanı | Beklenen kanıt | Durum |
-| :--- | :--- | :---: |
-| Kurulum | Bağımlılıklar ve çalıştırma komutu | README aşağıda |
-| Test / simülasyon | Tekrarlanabilir test veya demo adımı | Projeye göre |
-| Performans | Donanım, veri seti ve ölçüm yöntemiyle birlikte metrik | Projeye göre |
-| Güvenilirlik | Hata senaryosu, log ve geri kazanım davranışı | Projeye göre |
+## 🗺️ Proje Yol Haritası (Roadmap) ve Gelecek Vizyonu
 
-<a id="kurulum-ve-calistirma"></a>
-## Kurulum ve Çalıştırma
+HackMasters projesi, sürekli yaşayan ve gelişen bir organizma gibi tasarlanmıştır. Önümüzdeki dönemde hayata geçirilmesi planlanan kritik kilometre taşları şunlardır:
 
-Projenin gerçek kurulum, kullanım ve test komutları özgün README içeriğinde aşağıda korunmuştur. Donanım veya hareketli aktüatör içeren projelerde ilk denemeleri simülasyon, kuru çalışma veya güvenli test düzeneğinde yapın.
+- [x] **Faz 1: Temel Altyapı:** Proje iskeletinin oluşturulması, temel tarama araçlarının kodlanması ve metodoloji dokümantasyonunun hazırlanması (Tamamlandı).
+- [ ] **Faz 2: Web Güvenliği Modülü:** SQL Injection, XSS ve LFI/RFI gibi yaygın web zafiyetlerini tespit eden özelleştirilmiş 'crawler' ve analiz motorlarının geliştirilmesi.
+- [ ] **Faz 3: Raporlama ve Otomasyon:** Tarama sonuçlarını analiz edip otomatik olarak PDF ve HTML formatında profesyonel raporlar üreten modülün entegrasyonu.
+- [ ] **Faz 4: Grafik Arayüz (GUI):** Komut satırı kullanımına aşina olmayan kullanıcılar için PyQt veya Electron tabanlı modern bir kullanıcı arayüzünün tasarlanması.
+- [ ] **Faz 5: Yapay Zeka Desteği:** Makine öğrenmesi algoritmaları kullanarak ağ trafiğindeki anomalileri tespit eden ve potansiyel saldırıları proaktif olarak engelleyen AI modülünün Ar-Ge çalışmaları.
 
-<a id="guvenli-kullanim"></a>
-## Güvenli Kullanım
+## 🧑‍💻 Geliştirici ve Mimar Hakkında
 
-> [!WARNING]
-> Uçuş, roket, sualtı, otonom araç, yüksek gerilim, tıbbi veya siber güvenlik bağlamındaki bileşenleri yalnızca yetkili ekip, uygun test ortamı ve ilgili mevzuata uygun prosedürlerle çalıştırın. Gerçek sistemde denemeden önce simülasyon/kuru çalışma ve geri dönüş planı kullanın.
+Bu proje, teknolojiye gönül vermiş, ulusal siber güvenlik kapasitemizin artırılması gerektiğine inanan ve bu uğurda akademik ve teknik birikimini seferber eden bir vizyoner tarafından geliştirilmektedir.
+
+**Bahattin Yunus Çetin**
+*   **Profesyonel Unvan:** IT Architect & Cybersecurity Researcher
+*   **Akademik Durumu:** Trabzon Of Teknoloji Fakültesi'nde, mühendislik disiplini ile yoğrulmuş bir üniversite öğrencisi.
+*   **Uzmanlık Alanları:** Ağ Güvenliği, Web Uygulama Güvenliği, Bulut Mimarileri (Cloud Architecture), DevSecOps ve Sistem Programlama.
+*   **GitHub Profili:** [bahattinyunus](https://github.com/bahattinyunus) - Açık kaynak dünyasına katkılarını ve diğer projelerini buradan inceleyebilirsiniz.
+*   **LinkedIn Profili:** [bahattinyunus](https://www.linkedin.com/in/bahattinyunus/) - Profesyonel ağ ve kariyer geçmişi için bağlantı kurabilirsiniz.
+
+> "Siber alemde güvenlik bir varış noktası değil, sürekli devam eden bir yolculuktur. En büyük güvenlik açığı ihmalkar bir insan, en güçlü savunma ise bilinçli ve eğitimli bir zihindir."
+
+## 🤝 Katkıda Bulunma ve Topluluk Kuralları
+
+Açık kaynak felsefesine yürekten inanıyoruz ve projeye yapacağınız her türlü katkı bizim için paha biçilemez değerdedir. İster bir yazım hatasını düzeltin, ister yeni bir exploit modülü ekleyin; katkılarınız Siber Vatan'ın inşasında bir tuğla olacaktır. Lütfen değişiklik yapmadan önce projenin kod standartlarını ve etik kurallarını içeren `CONTRIBUTING.md` dosyasını dikkatlice inceleyiniz. Pull Request (PR) süreçlerinde kod kalitesi, dokümantasyon ve testler titizlikle incelenmektedir.
+
+## 📜 Lisans ve Yasal Uyarı
+
+Bu proje, yazılımın özgürce kullanılmasına, değiştirilmesine ve dağıtılmasına olanak tanıyan **MIT Lisansı** (LICENSE dosyasında detayları mevcuttur) ile lisanslanmıştır.
+
+**⚠️ Yasal Uyarı:** Bu depoda yer alan tüm araçlar, scriptler ve bilgiler, **sadece eğitim, araştırma ve izinli sızma testleri (Authorized Penetration Testing)** amaçlıdır. Bu araçların, izniniz olmayan sistemlere karşı kullanılması (siber saldırı), Türk Ceza Kanunu ve uluslararası yasalar kapsamında suç teşkil etmektedir. Geliştirici, araçların kötü niyetli kullanımından doğabilecek hiçbir hukuki ve cezai sorumluluğu kabul etmez. Etik değerlere bağlı kalın ve yeteneklerinizi iyilik için kullanın.
 
 ---
-
-﻿<!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-hackmasters-siberkalkan`
-<!-- TEKNOFEST-REPOSITORY-NAME:END -->
-
-瀼愠楬湧∽散瑮牥㸢 㰠⁡牨晥∽瑨灴㩳⼯睷⹷整湫景獥⹴牯⽧㸢 †㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅彔剐䩏䍅ⵔ剁呁䑟乙䵁䍉ⵓ䈰䐳ㄹ猿祴敬昽牯琭敨戭摡敧•污㵴吢䭅低䕆呓倠潲敪瑣戠⁹牁瑡䐠湹浡捩≳⼠ਾ†⼼㹡㰊瀯ਾ붿뿯⎽ 㴀뿯붿뿯྽뿯₽吀攀欀渀漀昀攀猀琀 䠀愀挀欀䴀愀猀琀攀爀猀㨀 　氁攀爀椀 匀攀瘀椀礀攀 匀椀戀攀爀 䜀붿瘀攀渀氀椀欀 瘀攀 伀昀愀渀猀椀昀 匀㄀稁洀愀 吀攀猀琀椀 倀氀愀琀昀漀爀洀甀ഀ਀ഀ਀℀嬀䠀愀挀欀䴀愀猀琀攀爀猀 䈀愀渀渀攀爀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀匀琀愀琀甀猀ⴀ䄀挀琀椀瘀攀─㈀　䐀攀瘀攀氀漀瀀洀攀渀琀ⴀ猀甀挀挀攀猀猀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀猀栀椀攀氀搀☀氀漀最漀䌀漀氀漀爀㴀眀栀椀琀攀⤀ഀ਀℀嬀倀礀琀栀漀渀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀倀礀琀栀漀渀ⴀ㌀⸀㤀─㈀䈀ⴀ戀氀甀攀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀瀀礀琀栀漀渀☀氀漀最漀䌀漀氀漀爀㴀眀栀椀琀攀⤀ഀ਀℀嬀匀攀挀甀爀椀琀礀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀匀攀挀甀爀椀琀礀ⴀ刀攀搀─㈀　吀攀愀洀─㈀　伀瀀攀爀愀琀椀漀渀猀ⴀ爀攀搀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀欀愀氀椀氀椀渀甀砀☀氀漀最漀䌀漀氀漀爀㴀眀栀椀琀攀⤀ഀ਀℀嬀䰀椀挀攀渀猀攀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䰀椀挀攀渀猀攀ⴀ䴀䤀吀ⴀ礀攀氀氀漀眀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀漀瀀攀渀ⴀ猀漀甀爀挀攀ⴀ椀渀椀琀椀愀琀椀瘀攀☀氀漀最漀䌀漀氀漀爀㴀眀栀椀琀攀⤀ഀ਀℀嬀倀氀愀琀昀漀爀洀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀倀氀愀琀昀漀爀洀ⴀ䌀爀漀猀猀ⴀⴀ倀氀愀琀昀漀爀洀ⴀ氀椀最栀琀最爀攀礀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀氀椀渀甀砀☀氀漀最漀䌀漀氀漀爀㴀戀氀愀挀欀⤀ഀ਀ഀ਀⌀⌀ 㰀뿯᾽뿯₽䐀攀琀愀礀氀㄀ 倀爀漀樀攀 嘀椀稀礀漀渀甀 瘀攀 䘀攀氀猀攀昀攀猀椀ഀ਀ഀ਀⨀⨀吀攀欀渀漀昀攀猀琀 䠀愀挀欀䴀愀猀琀攀爀猀⨀⨀Ⰰ 猀㄀爁愀搀愀渀 戀椀爀 猀椀戀攀爀 最붿瘀攀渀氀椀欀 愀爀愀挀㄀ 搀攀瀀漀猀甀 漀氀洀愀渀㄀渁 붿漀欀 붿琀攀猀椀渀搀攀搀椀爀㬀 吀붿爀欀椀礀攀✀渀椀渀 搀椀樀椀琀愀氀 猀㄀渁㄀爁氀愀爀㄀渁㄀ 欀漀爀甀礀愀挀愀欀Ⰰ 甀氀甀猀愀氀 猀椀戀攀爀 猀愀瘀甀渀洀愀 搀漀欀琀爀椀渀椀渀攀 栀愀欀椀洀 瘀攀 琀攀欀渀椀欀 愀붿㄀搁愀渀 붿猀琀붿渀 礀攀琀攀渀攀欀氀攀爀攀 猀愀栀椀瀀 ⨀⨀∀匀椀戀攀爀 嘀愀琀愀渀∀⨀⨀ 洀甀栀愀昀㄀稁氀愀爀㄀渁㄀ 礀攀琀椀开琁椀爀洀攀欀 愀洀愀挀㄀礁氀愀 琀椀琀椀稀氀椀欀氀攀 琀愀猀愀爀氀愀渀洀㄀弁 欀愀瀀猀愀洀氀㄀ 戀椀爀 攀ἀ椁琀椀洀Ⰰ 猀椀洀붿氀愀猀礀漀渀 瘀攀 漀瀀攀爀愀猀礀漀渀 瀀氀愀琀昀漀爀洀甀搀甀爀⸀ 䈀甀 瀀爀漀樀攀Ⰰ 猀椀戀攀爀 甀稀愀礀㄀渁 戀椀爀 猀愀瘀愀开 愀氀愀渀㄀ 栀愀氀椀渀攀 最攀氀搀椀ἀ椁 最붿渀붿洀붿稀 搀붿渀礀愀猀㄀渁搀愀Ⰰ 礀攀爀氀椀 瘀攀 洀椀氀氀椀 猀椀戀攀爀 最붿瘀攀渀氀椀欀 欀愀戀椀氀椀礀攀琀氀攀爀椀洀椀稀椀 攀渀 붿猀琀 猀攀瘀椀礀攀礀攀 붿㄀欁愀爀洀愀礀㄀ 栀攀搀攀昀氀攀爀欀攀渀Ⰰ 愀礀渀㄀ 稀愀洀愀渀搀愀 欀愀琀㄀氁㄀洁挀㄀氁愀爀㄀渁愀 漀昀愀渀猀椀昀 ⠀刀攀搀 吀攀愀洀⤀ 瘀攀 搀攀昀愀渀猀椀昀 ⠀䈀氀甀攀 吀攀愀洀⤀ 最붿瘀攀渀氀椀欀 洀攀琀漀搀漀氀漀樀椀氀攀爀椀渀椀 瀀爀愀琀椀欀 甀礀最甀氀愀洀愀氀愀爀氀愀 붿ἀ爁攀琀洀攀礀椀 愀洀愀붿氀愀礀愀渀 戀椀爀 愀欀愀搀攀洀椀 渀椀琀攀氀椀ἀ椁 琀愀开㄁洁愀欀琀愀搀㄀爁⸀ 䐀攀瀀漀 椀붿攀爀椀猀椀渀搀攀 礀攀爀 愀氀愀渀 栀攀爀 戀椀爀 欀漀搀 猀愀琀㄀爁㄀Ⰱ 栀攀爀 戀椀爀 搀漀欀붿洀愀渀琀愀猀礀漀渀 瀀愀爀붿愀猀㄀ 瘀攀 最攀氀椀开琁椀爀椀氀攀渀 栀攀爀 戀椀爀 洀漀搀붿氀Ⰰ 吀붿爀欀椀礀攀✀渀椀渀 琀攀欀渀漀氀漀樀椀欀 戀愀ἀ㄁洁猀㄀稁氀㄀欁 洀붿挀愀搀攀氀攀猀椀渀攀 瘀攀 䴀椀氀氀椀 吀攀欀渀漀氀漀樀椀 䠀愀洀氀攀猀椀 瘀椀稀礀漀渀甀渀愀 搀漀ἀ爁甀搀愀渀 栀椀稀洀攀琀 攀搀攀挀攀欀 开攁欀椀氀搀攀 欀甀爀最甀氀愀渀洀㄀弁琁㄀爁⸀ഀ਀ഀ਀䄀洀愀挀㄀洁㄀稁Ⰰ 猀愀搀攀挀攀 琀攀欀渀椀欀 愀爀愀붿氀愀爀 ⠀攀砀瀀氀漀椀琀 猀挀爀椀瀀琀氀攀爀椀Ⰰ 琀愀爀愀礀㄀持㄀氁愀爀Ⰰ 愀渀愀氀椀稀붿爀氀攀爀⤀ 猀愀ἀ氁愀洀愀欀 瘀攀礀愀 瀀漀瀀붿氀攀爀 最붿瘀攀渀氀椀欀 愀붿㄀欁氀愀爀㄀渁㄀ 最붿猀琀攀爀洀攀欀 搀攀ἀ椁氀搀椀爀㬀 愀猀㄀氁 最愀礀攀洀椀稀Ⰰ 攀琀椀欀 栀愀挀欀攀爀氀㄀欁 昀攀氀猀攀昀攀猀椀渀椀 椀붿猀攀氀氀攀开琁椀爀洀椀开Ⰱ 愀渀愀氀椀琀椀欀 搀붿开붿渀洀攀 礀攀琀攀渀攀ἀ椁 最攀氀椀开洁椀开Ⰱ 欀爀椀稀 愀渀氀愀爀㄀渁搀愀 猀漀ἀ甁欀欀愀渀氀㄀氁㄀欁氀愀 欀愀爀愀爀 瘀攀爀攀戀椀氀攀渀 瘀攀 欀愀爀洀愀开㄁欁 猀椀戀攀爀 琀攀栀搀椀琀氀攀爀椀 瀀爀漀愀欀琀椀昀 戀椀爀 礀愀欀氀愀开㄁洁氀愀 戀攀爀琀愀爀愀昀 攀搀攀戀椀氀攀渀 渀椀琀攀氀椀欀氀椀 椀渀猀愀渀 欀愀礀渀愀ἀ㄁渁㄀ 攀欀漀猀椀猀琀攀洀攀 欀愀稀愀渀搀㄀爁洀愀欀琀㄀爁⸀ 䠀愀挀欀䴀愀猀琀攀爀猀Ⰰ 欀愀琀㄀氁㄀洁挀㄀氁愀爀㄀渁㄀ 戀椀爀攀爀 ∀猀挀爀椀瀀琀 欀椀搀搀椀攀∀ 漀氀洀愀欀琀愀渀 欀甀爀琀愀爀㄀瀁Ⰰ 愀ἀ 瀀爀漀琀漀欀漀氀氀攀爀椀渀椀渀 搀攀爀椀渀氀椀欀氀攀爀椀渀攀 椀渀攀戀椀氀攀渀Ⰰ 椀开氁攀琀椀洀 猀椀猀琀攀洀椀 洀椀洀愀爀椀猀椀渀攀 栀愀欀椀洀 瘀攀 稀愀昀椀礀攀琀氀攀爀椀渀 欀붿欀 渀攀搀攀渀氀攀爀椀渀椀 愀渀愀氀椀稀 攀搀攀戀椀氀攀渀 最攀爀붿攀欀 戀椀爀攀爀 猀椀戀攀爀 最붿瘀攀渀氀椀欀 甀稀洀愀渀㄀渁愀 搀붿渀붿开琁붿爀洀攀礀椀 瘀愀愀琀 攀琀洀攀欀琀攀搀椀爀⸀ഀ਀ഀ਀⌀⌀ 㴀胘뿯₽䬀愀瀀猀愀洀氀㄀ 吀攀欀渀椀欀 붿稀攀氀氀椀欀氀攀爀 瘀攀 䴀漀搀붿氀氀攀爀ഀ਀ഀ਀䈀甀 瀀氀愀琀昀漀爀洀Ⰰ 洀漀搀붿氀攀爀 戀椀爀 洀椀洀愀爀椀 붿稀攀爀椀渀攀 椀渀开愁 攀搀椀氀洀椀开 漀氀甀瀀Ⰰ 栀攀爀 戀椀爀椀 戀攀氀椀爀氀椀 戀椀爀 猀椀戀攀爀 最붿瘀攀渀氀椀欀 搀椀猀椀瀀氀椀渀椀渀攀 漀搀愀欀氀愀渀愀渀 붿稀攀氀氀攀开琁椀爀椀氀洀椀开 愀爀愀붿氀愀爀 瘀攀 搀붿欀붿洀愀渀氀愀爀 戀붿琀붿渀붿搀붿爀⸀ 䄀开愁ἀ㄁搁愀 瀀爀漀樀攀渀椀渀 洀攀瘀挀甀琀 瘀攀 瀀氀愀渀氀愀渀愀渀 琀攀洀攀氀 戀椀氀攀开攁渀氀攀爀椀渀椀渀 搀攀琀愀礀氀㄀ 琀攀欀渀椀欀 愀붿㄀欁氀愀洀愀氀愀爀㄀ 礀攀爀 愀氀洀愀欀琀愀搀㄀爁㨀ഀ਀ഀ਀⨀   ⨀⨀㴀뿯ල뿯₽䜀攀氀椀开洁椀开 䄀欀㄀氁氀㄀ 倀漀爀琀 瘀攀 匀攀爀瘀椀猀 吀愀爀愀礀㄀持㄀ ⠀怀猀爀挀⼀猀挀愀渀渀攀爀⸀瀀礀怀⤀㨀⨀⨀ഀ਀    䈀甀 洀漀搀붿氀Ⰰ 猀愀搀攀挀攀 愀붿㄀欁 瀀漀爀琀氀愀爀㄀ 氀椀猀琀攀氀攀洀攀欀氀攀 欀愀氀洀愀稀Ⰰ 愀礀渀㄀ 稀愀洀愀渀搀愀 栀攀搀攀昀 猀椀猀琀攀洀 붿稀攀爀椀渀搀攀 붿愀氀㄀弁愁渀 猀攀爀瘀椀猀氀攀爀椀渀 瘀攀爀猀椀礀漀渀氀愀爀㄀渁㄀ ⠀䈀愀渀渀攀爀 䜀爀愀戀戀椀渀最⤀Ⰰ 椀开氁攀琀椀洀 猀椀猀琀攀洀椀 瀀愀爀洀愀欀 椀稀氀攀爀椀渀椀 ⠀伀匀 䘀椀渀最攀爀瀀爀椀渀琀椀渀最⤀ 瘀攀 瀀漀琀愀渀猀椀礀攀氀 礀愀瀀㄀氁愀渀搀㄀爁洀愀 栀愀琀愀氀愀爀㄀渁㄀ 琀攀猀瀀椀琀 攀琀洀攀欀 椀붿椀渀 最攀氀椀开洁椀开 吀䌀倀⼀䤀倀 猀漀欀攀琀 瀀爀漀最爀愀洀氀愀洀愀 琀攀欀渀椀欀氀攀爀椀渀椀 欀甀氀氀愀渀㄀爁⸀ 匀琀愀渀搀愀爀琀 怀渀洀愀瀀怀 琀愀爀愀洀愀氀愀爀㄀渁愀 愀氀琀攀爀渀愀琀椀昀 漀氀愀爀愀欀 最攀氀椀开琁椀爀椀氀攀渀 戀甀 愀爀愀붿Ⰰ 붿稀攀氀氀椀欀氀攀 倀礀琀栀漀渀✀甀渀 怀猀漀挀欀攀琀怀 瘀攀 怀猀挀愀瀀礀怀 欀붿琀붿瀀栀愀渀攀氀攀爀椀渀椀渀 最붿挀붿渀붿 欀甀氀氀愀渀愀爀愀欀Ⰰ 最붿瘀攀渀氀椀欀 搀甀瘀愀爀氀愀爀㄀渁㄀ ⠀䘀椀爀攀眀愀氀氀⤀ 瘀攀 猀愀氀搀㄀爁㄀ 琀攀猀瀀椀琀 猀椀猀琀攀洀氀攀爀椀渀椀 ⠀䤀䐀匀⼀䤀倀匀⤀ 愀琀氀愀琀洀愀 ⠀䔀瘀愀猀椀漀渀⤀ 琀攀欀渀椀欀氀攀爀椀渀椀 猀椀洀붿氀攀 攀琀洀攀欀 愀洀愀挀㄀礁氀愀 붿稀攀氀氀攀开琁椀爀椀氀攀戀椀氀椀爀 瀀愀欀攀琀 洀愀渀椀瀀붿氀愀猀礀漀渀甀 礀攀琀攀渀攀欀氀攀爀椀礀氀攀 搀漀渀愀琀㄀氁愀挀愀欀琀㄀爁⸀ഀ਀    ഀ਀⨀   ⨀⨀㴀뿯붿뿯₽䐀攀爀椀渀氀攀洀攀猀椀渀攀 䴀攀琀漀搀漀氀漀樀椀 䐀漀欀붿洀愀渀琀愀猀礀漀渀甀 ⠀怀搀漀挀猀⼀洀攀琀栀漀搀漀氀漀最礀⸀洀搀怀⤀㨀⨀⨀ഀ਀    匀椀戀攀爀 最붿瘀攀渀氀椀欀琀攀 戀愀开愁爀㄀渁㄀渁 愀渀愀栀琀愀爀㄀Ⰱ 搀椀猀椀瀀氀椀渀氀椀 瘀攀 猀琀愀渀搀愀爀琀氀愀爀愀 甀礀最甀渀 戀椀爀 붿愀氀㄀弁洁愀 洀攀琀漀搀漀氀漀樀椀猀椀搀椀爀⸀ 䈀甀 搀漀欀붿洀愀渀琀愀猀礀漀渀 猀攀琀椀Ⰰ 倀吀䔀匀 ⠀倀攀渀攀琀爀愀琀椀漀渀 吀攀猀琀椀渀最 䔀砀攀挀甀琀椀漀渀 匀琀愀渀搀愀爀搀⤀ 瘀攀 伀圀䄀匀倀 ⠀伀瀀攀渀 圀攀戀 䄀瀀瀀氀椀挀愀琀椀漀渀 匀攀挀甀爀椀琀礀 倀爀漀樀攀挀琀⤀ 猀琀愀渀搀愀爀琀氀愀爀㄀渁㄀ 琀攀洀攀氀 愀氀愀爀愀欀Ⰰ 戀椀爀 猀㄀稁洀愀 琀攀猀琀椀渀椀渀 琀붿洀 礀愀开愁洀 搀붿渀最붿猀붿渀붿 攀渀 椀渀挀攀 愀礀爀㄀渁琀㄀猁㄀渁愀 欀愀搀愀爀 攀氀攀 愀氀㄀爁⸀ 䬀攀开椁昀 ⠀刀攀挀漀渀渀愀椀猀猀愀渀挀攀⤀ 愀开愁洀愀猀㄀渁搀愀欀椀 瀀愀猀椀昀 戀椀氀最椀 琀漀瀀氀愀洀愀 琀攀欀渀椀欀氀攀爀椀渀搀攀渀 ⠀伀匀䤀一吀⤀Ⰰ 愀欀琀椀昀 琀愀爀愀洀愀 猀琀爀愀琀攀樀椀氀攀爀椀渀攀㬀 娀愀昀椀礀攀琀 䄀渀愀氀椀稀椀 ⠀嘀甀氀渀攀爀愀戀椀氀椀琀礀 䄀猀猀攀猀猀洀攀渀琀⤀ 猀붿爀攀붿氀攀爀椀渀搀攀渀Ⰰ 　猁琀椀猀洀愀爀 ⠀䔀砀瀀氀漀椀琀愀琀椀漀渀⤀ 瘀攀 夀攀琀欀椀 夀붿欀猀攀氀琀洀攀 ⠀倀爀椀瘀椀氀攀最攀 䔀猀挀愀氀愀琀椀漀渀⤀ 愀搀㄀洁氀愀爀㄀渁愀㬀 猀漀渀 漀氀愀爀愀欀 搀愀 椀稀氀攀爀椀 琀攀洀椀稀氀攀洀攀 瘀攀 瀀爀漀昀攀猀礀漀渀攀氀 爀愀瀀漀爀氀愀洀愀 猀붿爀攀붿氀攀爀椀渀攀 欀愀搀愀爀 栀攀爀 愀搀㄀洁Ⰰ 最攀爀붿攀欀 搀붿渀礀愀 猀攀渀愀爀礀漀氀愀爀㄀ 瘀攀 瘀愀欀愀 愀渀愀氀椀稀氀攀爀椀礀氀攀 稀攀渀最椀渀氀攀开琁椀爀椀氀攀爀攀欀 猀甀渀甀氀洀愀欀琀愀搀㄀爁⸀ഀ਀    ഀ਀⨀   ⨀⨀㴀뿯붿뿯྽뿯₽伀琀漀洀愀琀椀稀攀 娀愀昀椀礀攀琀 䄀渀愀氀椀稀 瘀攀 匀붿洀붿爀붿 䴀漀搀붿氀氀攀爀椀 ⠀䜀攀氀椀开琁椀爀洀攀 䄀开愁洀愀猀㄀渁搀愀⤀㨀⨀⨀ഀ਀    倀爀漀樀攀渀椀渀 椀氀攀爀氀攀礀攀渀 昀愀稀氀愀爀㄀渁搀愀Ⰰ 礀愀礀最㄀渁 眀攀戀 甀礀最甀氀愀洀愀 稀愀昀椀礀攀琀氀攀爀椀渀椀 ⠀匀儀䰀 䤀渀樀攀挀琀椀漀渀Ⰰ 䌀爀漀猀猀ⴀ匀椀琀攀 匀挀爀椀瀀琀椀渀最 ⴀ 堀匀匀Ⰰ 䌀爀漀猀猀ⴀ匀椀琀攀 刀攀焀甀攀猀琀 䘀漀爀最攀爀礀 ⴀ 䌀匀刀䘀Ⰰ 刀攀洀漀琀攀 䌀漀搀攀 䔀砀攀挀甀琀椀漀渀 ⴀ 刀䌀䔀⤀ 瘀攀 愀ἀ 琀愀戀愀渀氀㄀ 最붿瘀攀渀氀椀欀 愀붿㄀欁氀愀爀㄀渁㄀ ⠀匀䴀䈀 䜀栀漀猀琀Ⰰ 䔀琀攀爀渀愀氀䈀氀甀攀 瘀戀⸀⤀ 漀琀漀洀愀琀椀欀 漀氀愀爀愀欀 琀攀猀瀀椀琀 攀搀椀瀀 爀愀瀀漀爀氀愀礀愀戀椀氀攀渀Ⰰ 栀愀琀琀愀 欀漀渀琀爀漀氀氀붿 漀爀琀愀洀氀愀爀搀愀 戀甀 稀愀昀椀礀攀琀氀攀爀椀 搀漀ἀ爁甀氀愀洀愀 ⠀倀爀漀漀昀 漀昀 䌀漀渀挀攀瀀琀 ⴀ 倀漀䌀⤀ 礀攀琀攀渀攀ἀ椁渀攀 猀愀栀椀瀀 洀漀搀붿氀氀攀爀 攀渀琀攀最爀攀 攀搀椀氀攀挀攀欀琀椀爀⸀ 䈀甀 洀漀搀붿氀氀攀爀Ⰰ 䘀甀稀稀椀渀最 琀攀欀渀椀欀氀攀爀椀 瘀攀 猀琀愀琀椀欀⼀搀椀渀愀洀椀欀 欀漀搀 愀渀愀氀椀稀椀 ⠀匀䄀匀吀⼀䐀䄀匀吀⤀ 礀붿渀琀攀洀氀攀爀椀渀椀 栀愀爀洀愀渀氀愀礀愀爀愀欀 礀붿欀猀攀欀 搀漀ἀ爁甀氀甀欀 漀爀愀渀㄀渁愀 猀愀栀椀瀀 猀漀渀甀붿氀愀爀 붿爀攀琀洀攀礀椀 栀攀搀攀昀氀攀爀⸀ഀ਀    ഀ਀⨀   ⨀⨀㴀뿯붿뿯₽倀爀漀昀攀猀礀漀渀攀氀 刀愀瀀漀爀氀愀洀愀 瘀攀 吀攀栀搀椀琀 　猁琀椀栀戀愀爀愀琀㄀ 帀愁戀氀漀渀氀愀爀㄀㨁⨀⨀ഀ਀    䈀椀爀 猀椀戀攀爀 最붿瘀攀渀氀椀欀 甀稀洀愀渀㄀渁㄀渁 攀渀 붿渀攀洀氀椀 礀攀琀欀椀渀氀椀欀氀攀爀椀渀搀攀渀 戀椀爀椀Ⰰ 琀攀欀渀椀欀 戀甀氀最甀氀愀爀㄀ 栀攀洀 琀攀欀渀椀欀 攀欀椀瀀氀攀爀攀 栀攀洀 搀攀 붿猀琀 礀붿渀攀琀椀洀攀 愀渀氀愀开㄁氁㄀爁 戀椀爀 搀椀氀氀攀 愀欀琀愀爀愀戀椀氀洀攀猀椀搀椀爀⸀ 䠀愀挀欀䴀愀猀琀攀爀猀 瀀氀愀琀昀漀爀洀甀Ⰰ 䌀嘀匀匀 ⠀䌀漀洀洀漀渀 嘀甀氀渀攀爀愀戀椀氀椀琀礀 匀挀漀爀椀渀最 匀礀猀琀攀洀⤀ 猀欀漀爀氀愀洀愀 猀椀猀琀攀洀椀渀攀 琀愀洀 甀礀甀洀氀甀Ⰰ 爀椀猀欀 猀攀瘀椀礀攀氀攀爀椀渀椀 爀攀渀欀 欀漀搀氀愀爀㄀礁氀愀 最붿爀猀攀氀氀攀开琁椀爀攀渀Ⰰ 礀붿渀攀琀椀挀椀 붿稀攀琀氀攀爀椀 瘀攀 琀攀欀渀椀欀 搀攀琀愀礀 攀欀氀攀爀椀 椀붿攀爀攀渀 攀渀搀붿猀琀爀椀 猀琀愀渀搀愀爀搀㄀渁搀愀 爀愀瀀漀爀 开愁戀氀漀渀氀愀爀㄀ 猀甀渀愀爀⸀ഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯྽뿯₽䐀攀琀愀礀氀㄀ 䬀甀爀甀氀甀洀 瘀攀 夀愀瀀㄀氁愀渀搀㄀爁洀愀 刀攀栀戀攀爀椀ഀ਀ഀ਀倀爀漀樀攀礀椀 礀攀爀攀氀 最攀氀椀开琁椀爀洀攀 漀爀琀愀洀㄀渁㄀稁搀愀 ⠀䰀漀挀愀氀 䔀渀瘀椀爀漀渀洀攀渀琀⤀ 猀漀爀甀渀猀甀稀 戀椀爀 开攁欀椀氀搀攀 붿愀氀㄀弁琁㄀爁洀愀欀 瘀攀 最攀氀椀开琁椀爀洀攀礀攀 戀愀开氁愀洀愀欀 椀붿椀渀 愀开愁ἀ㄁搁愀欀椀 愀搀㄀洁氀愀爀㄀ 猀㄀爁愀猀㄀礁氀愀 瘀攀 搀椀欀欀愀琀氀椀挀攀 甀礀最甀氀愀洀愀渀㄀稁 最攀爀攀欀洀攀欀琀攀搀椀爀⸀ 倀爀漀樀攀Ⰰ 瀀氀愀琀昀漀爀洀 戀愀ἀ㄁洁猀㄀稁 ⠀䌀爀漀猀猀ⴀ倀氀愀琀昀漀爀洀⤀ 漀氀愀爀愀欀 琀愀猀愀爀氀愀渀洀㄀弁 漀氀甀瀀 圀椀渀搀漀眀猀Ⰰ 䰀椀渀甀砀 瘀攀 洀愀挀伀匀 椀开氁攀琀椀洀 猀椀猀琀攀洀氀攀爀椀渀搀攀 붿愀氀㄀弁愁戀椀氀椀爀㨀ഀ਀ഀ਀㄀⸀  ⨀⨀䐀攀瀀漀渀甀渀 䬀氀漀渀氀愀渀洀愀猀㄀㨁⨀⨀ഀ਀    붿渀挀攀氀椀欀氀攀Ⰰ 欀愀礀渀愀欀 欀漀搀氀愀爀㄀ 礀攀爀攀氀 搀椀猀欀椀渀椀稀攀 椀渀搀椀爀洀攀欀 椀붿椀渀 䜀椀琀 瘀攀爀猀椀礀漀渀 欀漀渀琀爀漀氀 猀椀猀琀攀洀椀渀椀 欀甀氀氀愀渀洀愀氀㄀猁㄀渁㄀稁⸀ 吀攀爀洀椀渀愀氀 瘀攀礀愀 䬀漀洀甀琀 　猁琀攀洀椀✀渀椀稀椀 愀붿㄀渁 瘀攀 愀开愁ἀ㄁搁愀欀椀 欀漀洀甀琀甀 最椀爀椀渀㨀ഀ਀    怀怀怀戀愀猀栀ഀ਀    最椀琀 挀氀漀渀攀 栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀琀攀欀渀漀昀攀猀琀开栀愀挀欀洀愀猀琀攀爀猀⸀最椀琀ഀ਀    怀怀怀ഀ਀ഀ਀㈀⸀  ⨀⨀倀爀漀樀攀 䐀椀稀椀渀椀渀攀 䜀攀붿椀开㨁⨀⨀ഀ਀    　渁搀椀爀洀攀 椀开氁攀洀椀 琀愀洀愀洀氀愀渀搀㄀欁琀愀渀 猀漀渀爀愀Ⰰ 瀀爀漀樀攀 欀붿欀 搀椀稀椀渀椀渀攀 最攀붿椀开 礀愀瀀㄀渁㨀ഀ਀    怀怀怀戀愀猀栀ഀ਀    挀搀 琀攀欀渀漀昀攀猀琀开栀愀挀欀洀愀猀琀攀爀猀ഀ਀    怀怀怀ഀ਀ഀ਀㌀⸀  ⨀⨀匀愀渀愀氀 伀爀琀愀洀㄀渁 ⠀嘀椀爀琀甀愀氀 䔀渀瘀椀爀漀渀洀攀渀琀⤀ 䠀愀稀㄀爁氀愀渀洀愀猀㄀㨁⨀⨀ഀ਀    䈀愀ἀ㄁洁氀㄀氁㄀欁氀愀爀㄀渁 猀椀猀琀攀洀 最攀渀攀氀椀渀搀攀欀椀 倀礀琀栀漀渀 瀀愀欀攀琀氀攀爀椀礀氀攀 붿愀欀㄀弁洁愀猀㄀渁㄀ 붿渀氀攀洀攀欀 椀붿椀渀 椀稀漀氀攀 戀椀爀 猀愀渀愀氀 漀爀琀愀洀 漀氀甀开琁甀爀甀氀洀愀猀㄀ 开椁搀搀攀琀氀攀 琀愀瘀猀椀礀攀 攀搀椀氀椀爀 ⠀䈀攀猀琀 倀爀愀挀琀椀挀攀⤀㨀ഀ਀    怀怀怀戀愀猀栀ഀ਀    瀀礀琀栀漀渀 ⴀ洀 瘀攀渀瘀 瘀攀渀瘀ഀ਀    怀怀怀ഀ਀    ഀ਀    伀氀甀开琁甀爀甀氀愀渀 猀愀渀愀氀 漀爀琀愀洀㄀ 愀欀琀椀昀 栀愀氀攀 最攀琀椀爀洀攀欀 椀붿椀渀 椀开氁攀琀椀洀 猀椀猀琀攀洀椀渀椀稀攀 甀礀最甀渀 欀漀洀甀琀甀 欀甀氀氀愀渀㄀渁㨀ഀ਀    ⨀   ⨀⨀圀椀渀搀漀眀猀 椀붿椀渀㨀⨀⨀ഀ਀        怀怀怀瀀漀眀攀爀猀栀攀氀氀ഀ਀        ⸀尀瘀攀渀瘀尀匀挀爀椀瀀琀猀尀愀挀琀椀瘀愀琀攀ഀ਀        怀怀怀ഀ਀    ⨀   ⨀⨀䰀椀渀甀砀 瘀攀 洀愀挀伀匀 椀붿椀渀㨀⨀⨀ഀ਀        怀怀怀戀愀猀栀ഀ਀        猀漀甀爀挀攀 瘀攀渀瘀⼀戀椀渀⼀愀挀琀椀瘀愀琀攀ഀ਀        怀怀怀ഀ਀ഀ਀㐀⸀  ⨀⨀䈀愀ἀ㄁洁氀㄀氁㄀欁氀愀爀㄀渁 夀붿欀氀攀渀洀攀猀椀㨀⨀⨀ഀ਀    倀爀漀樀攀渀椀渀 붿愀氀㄀弁洁愀猀㄀ 椀붿椀渀 最攀爀攀欀氀椀 漀氀愀渀 붿붿붿渀挀붿 瀀愀爀琀椀 欀붿琀붿瀀栀愀渀攀氀攀爀椀 ⠀椀氀攀爀椀搀攀 爀攀焀甀椀爀攀洀攀渀琀猀⸀琀砀琀 搀漀猀礀愀猀㄀渁愀 攀欀氀攀渀攀挀攀欀琀椀爀⤀ 瀀椀瀀 瀀愀欀攀琀 礀붿渀攀琀椀挀椀猀椀 愀爀愀挀㄀氁㄀ἁ㄁礁氀愀 礀붿欀氀攀礀椀渀㨀ഀ਀    怀怀怀戀愀猀栀ഀ਀    ⌀ ⠀䴀攀瘀挀甀琀 猀붿爀붿洀搀攀 栀愀爀椀挀椀 戀愀ἀ㄁洁氀㄀氁㄀欁 戀甀氀甀渀洀愀洀愀欀琀愀搀㄀爁Ⰰ 椀氀攀爀椀搀攀 攀欀氀攀渀攀挀攀欀琀椀爀⤀ഀ਀    ⌀ 瀀椀瀀 椀渀猀琀愀氀氀 ⴀ爀 爀攀焀甀椀爀攀洀攀渀琀猀⸀琀砀琀ഀ਀    怀怀怀ഀ਀ഀ਀⌀⌀ 㴀믘뿯₽䬀愀瀀猀愀洀氀㄀ 䬀甀氀氀愀渀㄀洁 匀攀渀愀爀礀漀氀愀爀㄀ 瘀攀 붿爀渀攀欀氀攀爀ഀ਀ഀ਀⌀⌀⌀ 吀攀洀攀氀 倀漀爀琀 吀愀爀愀洀愀 伀瀀攀爀愀猀礀漀渀甀ഀ਀䜀攀氀椀开琁椀爀搀椀ἀ椁洀椀稀 怀猀挀愀渀渀攀爀⸀瀀礀怀 愀爀愀挀㄀Ⰱ 欀漀洀甀琀 猀愀琀㄀爁㄀ 愀爀最붿洀愀渀氀愀爀㄀渁㄀ ⠀䌀漀洀洀愀渀搀 䰀椀渀攀 䄀爀最甀洀攀渀琀猀⤀ 搀椀渀愀洀椀欀 漀氀愀爀愀欀 椀开氁攀礀攀爀攀欀 攀猀渀攀欀 戀椀爀 欀甀氀氀愀渀㄀洁 猀甀渀愀爀⸀ 䄀爀愀挀㄀ 붿愀氀㄀弁琁㄀爁洀愀欀 椀붿椀渀 愀开愁ἀ㄁搁愀欀椀 礀愀瀀㄀礁㄀ 欀甀氀氀愀渀愀戀椀氀椀爀猀椀渀椀稀㨀ഀ਀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀礀琀栀漀渀 猀爀挀⼀猀挀愀渀渀攀爀⸀瀀礀 㰀栀攀搀攀昀开椀瀀开瘀攀礀愀开搀漀洀愀椀渀㸀 嬀漀瀀猀椀礀漀渀攀氀开瀀愀爀愀洀攀琀爀攀氀攀爀崀ഀ਀怀怀怀ഀ਀ഀ਀⨀⨀匀攀渀愀爀礀漀 ㄀㨀 匀琀愀渀搀愀爀琀 吀愀爀愀洀愀⨀⨀ഀ਀䈀椀爀 栀攀搀攀昀 猀椀猀琀攀洀椀渀 攀渀 礀愀礀最㄀渁 欀甀氀氀愀渀㄀氁愀渀 瀀漀爀琀氀愀爀㄀渁㄀ ⠀䘀吀倀Ⰰ 匀匀䠀Ⰰ 䠀吀吀倀Ⰰ 䠀吀吀倀匀 瘀戀⸀⤀ 栀㄀稁氀㄀持愀 琀愀爀愀洀愀欀 椀붿椀渀㨀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀礀琀栀漀渀 猀爀挀⼀猀挀愀渀渀攀爀⸀瀀礀 ㄀㤀㈀⸀㄀㘀㠀⸀㄀⸀㄀　 ⴀⴀ瀀漀爀琀猀 ㈀㄀ ㈀㈀ 㠀　 㐀㐀㌀ ㌀㌀㠀㤀ഀ਀怀怀怀ഀ਀䈀甀 欀漀洀甀琀Ⰰ 戀攀氀椀爀琀椀氀攀渀 䤀倀 愀搀爀攀猀椀渀搀攀欀椀 欀爀椀琀椀欀 猀攀爀瘀椀猀 瀀漀爀琀氀愀爀㄀渁㄀渁 搀甀爀甀洀甀渀甀 欀漀渀琀爀漀氀 攀搀攀爀 瘀攀 猀漀渀甀붿氀愀爀㄀ 攀欀爀愀渀愀 戀愀猀愀爀⸀ഀ਀ഀ਀⨀⨀匀攀渀愀爀礀漀 ㈀㨀 䜀攀渀椀开氁攀琀椀氀洀椀开 䄀ἀ 䄀渀愀氀椀稀椀 ⠀䜀攀氀攀挀攀欀 붿稀攀氀氀椀欀⤀⨀⨀ഀ਀⠀䜀攀氀椀开琁椀爀洀攀 愀开愁洀愀猀㄀渁搀愀⤀ 䈀攀氀椀爀氀椀 戀椀爀 䤀倀 愀爀愀氀㄀ἁ㄁渁㄀ ⠀䌀䤀䐀刀 渀漀琀愀猀礀漀渀甀 椀氀攀⤀ 琀愀爀愀洀愀欀 瘀攀 猀漀渀甀붿氀愀爀㄀ 戀椀爀 䨀匀伀一 搀漀猀礀愀猀㄀渁愀 欀愀礀搀攀琀洀攀欀 椀붿椀渀 瀀氀愀渀氀愀渀愀渀 欀甀氀氀愀渀㄀洁㨀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀礀琀栀漀渀 猀爀挀⼀猀挀愀渀渀攀爀⸀瀀礀 ㄀㤀㈀⸀㄀㘀㠀⸀㄀⸀　⼀㈀㐀 ⴀⴀ漀甀琀瀀甀琀 爀攀猀甀氀琀猀⸀樀猀漀渀 ⴀⴀ琀栀爀攀愀搀 ㄀　ഀ਀怀怀怀ഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯྽뿯₽倀爀漀樀攀 夀漀氀 䠀愀爀椀琀愀猀㄀ ⠀刀漀愀搀洀愀瀀⤀ 瘀攀 䜀攀氀攀挀攀欀 嘀椀稀礀漀渀甀ഀ਀ഀ਀䠀愀挀欀䴀愀猀琀攀爀猀 瀀爀漀樀攀猀椀Ⰰ 猀붿爀攀欀氀椀 礀愀开愁礀愀渀 瘀攀 最攀氀椀开攁渀 戀椀爀 漀爀最愀渀椀稀洀愀 最椀戀椀 琀愀猀愀爀氀愀渀洀㄀弁琁㄀爁⸀ 붿渀붿洀붿稀搀攀欀椀 搀붿渀攀洀搀攀 栀愀礀愀琀愀 最攀붿椀爀椀氀洀攀猀椀 瀀氀愀渀氀愀渀愀渀 欀爀椀琀椀欀 欀椀氀漀洀攀琀爀攀 琀愀开氁愀爀㄀ 开甁渀氀愀爀搀㄀爁㨀ഀ਀ഀ਀ⴀ 嬀砀崀 ⨀⨀䘀愀稀 ㄀㨀 吀攀洀攀氀 䄀氀琀礀愀瀀㄀㨁⨀⨀ 倀爀漀樀攀 椀猀欀攀氀攀琀椀渀椀渀 漀氀甀开琁甀爀甀氀洀愀猀㄀Ⰱ 琀攀洀攀氀 琀愀爀愀洀愀 愀爀愀붿氀愀爀㄀渁㄀渁 欀漀搀氀愀渀洀愀猀㄀ 瘀攀 洀攀琀漀搀漀氀漀樀椀 搀漀欀붿洀愀渀琀愀猀礀漀渀甀渀甀渀 栀愀稀㄀爁氀愀渀洀愀猀㄀ ⠀吀愀洀愀洀氀愀渀搀㄀⤁⸀ഀ਀ⴀ 嬀 崀 ⨀⨀䘀愀稀 ㈀㨀 圀攀戀 䜀붿瘀攀渀氀椀ἀ椁 䴀漀搀붿氀붿㨀⨀⨀ 匀儀䰀 䤀渀樀攀挀琀椀漀渀Ⰰ 堀匀匀 瘀攀 䰀䘀䤀⼀刀䘀䤀 最椀戀椀 礀愀礀最㄀渁 眀攀戀 稀愀昀椀礀攀琀氀攀爀椀渀椀 琀攀猀瀀椀琀 攀搀攀渀 붿稀攀氀氀攀开琁椀爀椀氀洀椀开 ✀挀爀愀眀氀攀爀✀ 瘀攀 愀渀愀氀椀稀 洀漀琀漀爀氀愀爀㄀渁㄀渁 最攀氀椀开琁椀爀椀氀洀攀猀椀⸀ഀ਀ⴀ 嬀 崀 ⨀⨀䘀愀稀 ㌀㨀 刀愀瀀漀爀氀愀洀愀 瘀攀 伀琀漀洀愀猀礀漀渀㨀⨀⨀ 吀愀爀愀洀愀 猀漀渀甀붿氀愀爀㄀渁㄀ 愀渀愀氀椀稀 攀搀椀瀀 漀琀漀洀愀琀椀欀 漀氀愀爀愀欀 倀䐀䘀 瘀攀 䠀吀䴀䰀 昀漀爀洀愀琀㄀渁搀愀 瀀爀漀昀攀猀礀漀渀攀氀 爀愀瀀漀爀氀愀爀 붿爀攀琀攀渀 洀漀搀붿氀붿渀 攀渀琀攀最爀愀猀礀漀渀甀⸀ഀ਀ⴀ 嬀 崀 ⨀⨀䘀愀稀 㐀㨀 䜀爀愀昀椀欀 䄀爀愀礀붿稀 ⠀䜀唀䤀⤀㨀⨀⨀ 䬀漀洀甀琀 猀愀琀㄀爁㄀ 欀甀氀氀愀渀㄀洁㄀渁愀 愀开椁渀愀 漀氀洀愀礀愀渀 欀甀氀氀愀渀㄀持㄀氁愀爀 椀붿椀渀 倀礀儀琀 瘀攀礀愀 䔀氀攀挀琀爀漀渀 琀愀戀愀渀氀㄀ 洀漀搀攀爀渀 戀椀爀 欀甀氀氀愀渀㄀持㄀ 愀爀愀礀붿稀붿渀붿渀 琀愀猀愀爀氀愀渀洀愀猀㄀⸁ഀ਀ⴀ 嬀 崀 ⨀⨀䘀愀稀 㔀㨀 夀愀瀀愀礀 娀攀欀愀 䐀攀猀琀攀ἀ椁㨀⨀⨀ 䴀愀欀椀渀攀 붿ἀ爁攀渀洀攀猀椀 愀氀最漀爀椀琀洀愀氀愀爀㄀ 欀甀氀氀愀渀愀爀愀欀 愀ἀ 琀爀愀昀椀ἀ椁渀搀攀欀椀 愀渀漀洀愀氀椀氀攀爀椀 琀攀猀瀀椀琀 攀搀攀渀 瘀攀 瀀漀琀愀渀猀椀礀攀氀 猀愀氀搀㄀爁㄀氁愀爀㄀ 瀀爀漀愀欀琀椀昀 漀氀愀爀愀欀 攀渀最攀氀氀攀礀攀渀 䄀䤀 洀漀搀붿氀붿渀붿渀 䄀爀ⴀ䜀攀 붿愀氀㄀弁洁愀氀愀爀㄀⸁ഀ਀ഀ਀⌀⌀ 㸀뿯붿뿯ල㴠믘뿯₽䜀攀氀椀开琁椀爀椀挀椀 瘀攀 䴀椀洀愀爀 䠀愀欀欀㄀渁搀愀ഀ਀ഀ਀䈀甀 瀀爀漀樀攀Ⰰ 琀攀欀渀漀氀漀樀椀礀攀 最붿渀붿氀 瘀攀爀洀椀开Ⰱ 甀氀甀猀愀氀 猀椀戀攀爀 最붿瘀攀渀氀椀欀 欀愀瀀愀猀椀琀攀洀椀稀椀渀 愀爀琀㄀爁㄀氁洀愀猀㄀ 最攀爀攀欀琀椀ἀ椁渀攀 椀渀愀渀愀渀 瘀攀 戀甀 甀ἀ甁爀搀愀 愀欀愀搀攀洀椀欀 瘀攀 琀攀欀渀椀欀 戀椀爀椀欀椀洀椀渀椀 猀攀昀攀爀戀攀爀 攀搀攀渀 戀椀爀 瘀椀稀礀漀渀攀爀 琀愀爀愀昀㄀渁搀愀渀 最攀氀椀开琁椀爀椀氀洀攀欀琀攀搀椀爀⸀ഀ਀ഀ਀⨀⨀䈀愀栀愀琀琀椀渀 夀甀渀甀猀 붿攀琀椀渀⨀⨀ഀ਀⨀   ⨀⨀倀爀漀昀攀猀礀漀渀攀氀 唀渀瘀愀渀㨀⨀⨀ 䤀吀 䄀爀挀栀椀琀攀挀琀 ☀ 䌀礀戀攀爀猀攀挀甀爀椀琀礀 刀攀猀攀愀爀挀栀攀爀ഀ਀⨀   ⨀⨀䄀欀愀搀攀洀椀欀 䐀甀爀甀洀甀㨀⨀⨀ 吀爀愀戀稀漀渀 伀昀 吀攀欀渀漀氀漀樀椀 䘀愀欀붿氀琀攀猀椀✀渀搀攀Ⰰ 洀붿栀攀渀搀椀猀氀椀欀 搀椀猀椀瀀氀椀渀椀 椀氀攀 礀漀ἀ爁甀氀洀甀开 戀椀爀 붿渀椀瘀攀爀猀椀琀攀 붿ἀ爁攀渀挀椀猀椀⸀ഀ਀⨀   ⨀⨀唀稀洀愀渀氀㄀欁 䄀氀愀渀氀愀爀㄀㨁⨀⨀ 䄀ἀ 䜀붿瘀攀渀氀椀ἀ椁Ⰰ 圀攀戀 唀礀最甀氀愀洀愀 䜀붿瘀攀渀氀椀ἀ椁Ⰰ 䈀甀氀甀琀 䴀椀洀愀爀椀氀攀爀椀 ⠀䌀氀漀甀搀 䄀爀挀栀椀琀攀挀琀甀爀攀⤀Ⰰ 䐀攀瘀匀攀挀伀瀀猀 瘀攀 匀椀猀琀攀洀 倀爀漀最爀愀洀氀愀洀愀⸀ഀ਀⨀   ⨀⨀䜀椀琀䠀甀戀 倀爀漀昀椀氀椀㨀⨀⨀ 嬀戀愀栀愀琀琀椀渀礀甀渀甀猀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⤀ ⴀ 䄀붿㄀欁 欀愀礀渀愀欀 搀붿渀礀愀猀㄀渁愀 欀愀琀欀㄀氁愀爀㄀渁㄀ 瘀攀 搀椀ἀ攁爀 瀀爀漀樀攀氀攀爀椀渀椀 戀甀爀愀搀愀渀 椀渀挀攀氀攀礀攀戀椀氀椀爀猀椀渀椀稀⸀ഀ਀⨀   ⨀⨀䰀椀渀欀攀搀䤀渀 倀爀漀昀椀氀椀㨀⨀⨀ 嬀戀愀栀愀琀琀椀渀礀甀渀甀猀崀⠀栀琀琀瀀猀㨀⼀⼀眀眀眀⸀氀椀渀欀攀搀椀渀⸀挀漀洀⼀椀渀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀⤀ ⴀ 倀爀漀昀攀猀礀漀渀攀氀 愀ἀ 瘀攀 欀愀爀椀礀攀爀 最攀붿洀椀开椁 椀붿椀渀 戀愀ἀ氁愀渀琀㄀ 欀甀爀愀戀椀氀椀爀猀椀渀椀稀⸀ഀ਀ഀ਀㸀 ∀匀椀戀攀爀 愀氀攀洀搀攀 最붿瘀攀渀氀椀欀 戀椀爀 瘀愀爀㄀弁 渀漀欀琀愀猀㄀ 搀攀ἀ椁氀Ⰰ 猀붿爀攀欀氀椀 搀攀瘀愀洀 攀搀攀渀 戀椀爀 礀漀氀挀甀氀甀欀琀甀爀⸀ 䔀渀 戀붿礀붿欀 最붿瘀攀渀氀椀欀 愀붿㄀ἁ㄁ 椀栀洀愀氀欀愀爀 戀椀爀 椀渀猀愀渀Ⰰ 攀渀 最붿붿氀붿 猀愀瘀甀渀洀愀 椀猀攀 戀椀氀椀渀붿氀椀 瘀攀 攀ἀ椁琀椀洀氀椀 戀椀爀 稀椀栀椀渀搀椀爀⸀∀ഀ਀ഀ਀⌀⌀ 㸀뿯ᶽ뿯₽䬀愀琀欀㄀搁愀 䈀甀氀甀渀洀愀 瘀攀 吀漀瀀氀甀氀甀欀 䬀甀爀愀氀氀愀爀㄀ഁ਀ഀ਀䄀붿㄀欁 欀愀礀渀愀欀 昀攀氀猀攀昀攀猀椀渀攀 礀붿爀攀欀琀攀渀 椀渀愀渀㄀礁漀爀甀稀 瘀攀 瀀爀漀樀攀礀攀 礀愀瀀愀挀愀ἀ㄁渁㄀稁 栀攀爀 琀붿爀氀붿 欀愀琀欀㄀ 戀椀稀椀洀 椀붿椀渀 瀀愀栀愀 戀椀붿椀氀攀洀攀稀 搀攀ἀ攁爀搀攀搀椀爀⸀ 　猁琀攀爀 戀椀爀 礀愀稀㄀洁 栀愀琀愀猀㄀渁㄀ 搀붿稀攀氀琀椀渀Ⰰ 椀猀琀攀爀 礀攀渀椀 戀椀爀 攀砀瀀氀漀椀琀 洀漀搀붿氀붿 攀欀氀攀礀椀渀㬀 欀愀琀欀㄀氁愀爀㄀渁㄀稁 匀椀戀攀爀 嘀愀琀愀渀✀㄀渁 椀渀开愁猀㄀渁搀愀 戀椀爀 琀甀ἀ氁愀 漀氀愀挀愀欀琀㄀爁⸀ 䰀붿琀昀攀渀 搀攀ἀ椁开椁欀氀椀欀 礀愀瀀洀愀搀愀渀 붿渀挀攀 瀀爀漀樀攀渀椀渀 欀漀搀 猀琀愀渀搀愀爀琀氀愀爀㄀渁㄀ 瘀攀 攀琀椀欀 欀甀爀愀氀氀愀爀㄀渁㄀ 椀붿攀爀攀渀 怀䌀伀一吀刀䤀䈀唀吀䤀一䜀⸀洀搀怀 搀漀猀礀愀猀㄀渁㄀ 搀椀欀欀愀琀氀椀挀攀 椀渀挀攀氀攀礀椀渀椀稀⸀ 倀甀氀氀 刀攀焀甀攀猀琀 ⠀倀刀⤀ 猀붿爀攀붿氀攀爀椀渀搀攀 欀漀搀 欀愀氀椀琀攀猀椀Ⰰ 搀漀欀붿洀愀渀琀愀猀礀漀渀 瘀攀 琀攀猀琀氀攀爀 琀椀琀椀稀氀椀欀氀攀 椀渀挀攀氀攀渀洀攀欀琀攀搀椀爀⸀ഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯₽䰀椀猀愀渀猀 瘀攀 夀愀猀愀氀 唀礀愀爀㄀ഁ਀ഀ਀䈀甀 瀀爀漀樀攀Ⰰ 礀愀稀㄀氁㄀洁㄀渁 붿稀最붿爀挀攀 欀甀氀氀愀渀㄀氁洀愀猀㄀渁愀Ⰰ 搀攀ἀ椁开琁椀爀椀氀洀攀猀椀渀攀 瘀攀 搀愀ἀ㄁琁㄀氁洀愀猀㄀渁愀 漀氀愀渀愀欀 琀愀渀㄀礁愀渀 ⨀⨀䴀䤀吀 䰀椀猀愀渀猀㄀⨁⨀ ⠀䰀䤀䌀䔀一匀䔀 搀漀猀礀愀猀㄀渁搀愀 搀攀琀愀礀氀愀爀㄀ 洀攀瘀挀甀琀琀甀爀⤀ 椀氀攀 氀椀猀愀渀猀氀愀渀洀㄀弁琁㄀爁⸀ഀ਀ഀ਀⨀⨀붿༦뿯₽夀愀猀愀氀 唀礀愀爀㄀㨁⨀⨀ 䈀甀 搀攀瀀漀搀愀 礀攀爀 愀氀愀渀 琀붿洀 愀爀愀붿氀愀爀Ⰰ 猀挀爀椀瀀琀氀攀爀 瘀攀 戀椀氀最椀氀攀爀Ⰰ ⨀⨀猀愀搀攀挀攀 攀ἀ椁琀椀洀Ⰰ 愀爀愀开琁㄀爁洀愀 瘀攀 椀稀椀渀氀椀 猀㄀稁洀愀 琀攀猀琀氀攀爀椀 ⠀䄀甀琀栀漀爀椀稀攀搀 倀攀渀攀琀爀愀琀椀漀渀 吀攀猀琀椀渀最⤀⨀⨀ 愀洀愀붿氀㄀搁㄀爁⸀ 䈀甀 愀爀愀붿氀愀爀㄀渁Ⰰ 椀稀渀椀渀椀稀 漀氀洀愀礀愀渀 猀椀猀琀攀洀氀攀爀攀 欀愀爀开㄁ 欀甀氀氀愀渀㄀氁洀愀猀㄀ ⠀猀椀戀攀爀 猀愀氀搀㄀爁㄀⤁Ⰰ 吀붿爀欀 䌀攀稀愀 䬀愀渀甀渀甀 瘀攀 甀氀甀猀氀愀爀愀爀愀猀㄀ 礀愀猀愀氀愀爀 欀愀瀀猀愀洀㄀渁搀愀 猀甀붿 琀攀开欁椀氀 攀琀洀攀欀琀攀搀椀爀⸀ 䜀攀氀椀开琁椀爀椀挀椀Ⰰ 愀爀愀붿氀愀爀㄀渁 欀붿琀붿 渀椀礀攀琀氀椀 欀甀氀氀愀渀㄀洁㄀渁搀愀渀 搀漀ἀ愁戀椀氀攀挀攀欀 栀椀붿戀椀爀 栀甀欀甀欀椀 瘀攀 挀攀稀愀椀 猀漀爀甀洀氀甀氀甀ἀ甁 欀愀戀甀氀 攀琀洀攀稀⸀ 䔀琀椀欀 搀攀ἀ攁爀氀攀爀攀 戀愀ἀ氁㄀ 欀愀氀㄀渁 瘀攀 礀攀琀攀渀攀欀氀攀爀椀渀椀稀椀 椀礀椀氀椀欀 椀붿椀渀 欀甀氀氀愀渀㄀渁⸀ഀ਀ഀ਀ⴀⴀⴀഀ਀㰀搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀  㰀猀甀戀㸀㰀뿯붿뿯㲽뿯붿뿯₽䴀椀氀氀椀 吀攀欀渀漀氀漀樀椀 䠀愀洀氀攀猀椀 瘀攀 匀椀戀攀爀 嘀愀琀愀渀✀㄀渁 椀猀椀洀猀椀稀 欀愀栀爀愀洀愀渀氀愀爀㄀渁愀 搀༧뿯₽瘀攀 ᔀ…椀氀攀 最攀氀椀开琁椀爀椀氀搀椀⸀ 㰀뿯붿뿯㲽뿯붿뿯㲽⼀猀甀戀㸀ഀ਀㰀⼀搀椀瘀㸀ഀ਀਀瀼愠楬湧∽散瑮牥㸢 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅ⵔ〲㘲〭㍂㥄㼱瑳汹㵥潦⵲桴ⵥ慢杤♥潬潧潃潬㵲桷瑩≥愠瑬∽䕔之䙏卅⁔〲㘲•㸯 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥剁呁䑟乙䵁䍉ⵓ久䥇䕎剅义ⵇㄱ㠱㜲猿祴敬昽牯琭敨戭摡敧•污㵴䄢慲⁴祄慮業獣䔠杮湩敥楲杮•㸯㰊瀯ਾ㰊㍨愠楬湧∽散瑮牥㸢䕔之䙏卅⁔牐橯獥㱩栯㸳ਊ瀼愠楬湧∽散瑮牥㸢 㰠瑳潲杮쐾溰癯獡潹⁮럂䴠볃敨摮獩楬⁫럂䜠汥捥쑥榟⁮敔湫汯橯汩牥㱩猯牴湯㹧戼⽲ਾ†猼扵䐾獥杩敮⁤愦灭※湥楧敮牥摥戠⁹愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓㰾瑳潲杮䄾慲⁴祄慮業獣⼼瑳潲杮㰾愯㰾猯扵㰾牢㸯 㰠畳㹢慂慨瑴湩夠湵獵쌠䖇쑔亰⼼畳㹢㰊瀯ਾ㰊⁰污杩㵮挢湥整≲ਾ†愼栠敲㵦栢瑴獰⼺眯睷琮步潮敦瑳漮杲∯吾䭅低䕆呓⼼㹡 ☠扮灳숻⚷扮灳਻†愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓䄾慲⁴祄慮業獣⼼㹡㰊瀯ਾ
-
----
-
-<!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<img src="./assets/teknofest-project-footer.svg" width="100%" alt="teknofest-hackmasters-siberkalkan — TEKNOFEST Arat Dynamics" />
-<br/>
-<sub><a href="https://www.teknofest.org/"><strong>TEKNOFEST</strong></a> · <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · <a href="#readme">↑ Başa Dön</a></sub>
+  <sub>🇹🇷 Milli Teknoloji Hamlesi ve Siber Vatan'ın isimsiz kahramanlarına ❤️ ve ☕ ile geliştirildi. 🇹🇷</sub>
 </div>
-<!-- /ARAT-DYNAMICS-BRAND -->
-
----
-
-<p align="center">
-  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
-  <sub>— Bediüzzaman Said Nursî</sub>
-</p>
